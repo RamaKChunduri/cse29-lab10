@@ -3,9 +3,9 @@
 ## TOO BOARDE OF YOUR 9-5 
 ## CAN'T WAIT FOR THE WEEKEND 
 ## WANT KNOW IF ITS FRIDAY YET
-## [CLICK ME](http://a.com)	
+## [CLICK ME](https://isitfridayyet.net/)	
 
-![Image](http://url/a.png) 
+![Image](./wolfgang-hasselmann-_EG_Th77EmQ-unsplash.jpg) 
 
 > Blockquote
 > 
