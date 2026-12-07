@@ -5,12 +5,13 @@
 ## WANT KNOW IF ITS FRIDAY YET
 ## [CLICK ME](https://isitfridayyet.net/)	
 
-![Image](./wolfgang-hasselmann-_EG_Th77EmQ-unsplash.jpg) 
+![COW](./wolfgang-hasselmann-_EG_Th77EmQ-unsplash.jpg) 
 
 > Blockquote
 > 
 *Italic* 	
-**Bold** 	
+**Bold** 
+<u>Underlined</u>
 * List
 * List
 * List
