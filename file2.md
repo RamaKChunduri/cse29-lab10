@@ -1,17 +1,16 @@
-this is the second file.
 
-
-
-*Italic* 	
-**Bold** 	
-# Heading 1 	
-## Heading 2 	
-[Link](http://a.com)	
+	
+## TOO BOARDE OF YOUR 9-5 
+## CAN'T WAIT FOR THE WEEKEND 
+## WANT KNOW IF ITS FRIDAY YET
+## [CLICK ME](http://a.com)	
 
 ![Image](http://url/a.png) 
 
-> Blockquote 	  	
-
+> Blockquote
+> 
+*Italic* 	
+**Bold** 	
 * List
 * List
 * List
